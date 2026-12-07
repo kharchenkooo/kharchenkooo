@@ -1,10 +1,4 @@
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:321122,100:7D2344&amp;height=150&amp;section=header&amp;text=Анастасия%20Харченко&amp;fontSize=42&amp;fontColor=FFF5F7"
-    alt="Анастасия Харченко"
-    width="100%"
-  />
-</p>
+# Анастасия Харченко
 
 <p align="center">
   <strong>Python · ML / NLP · Компьютерные сети</strong><br>
